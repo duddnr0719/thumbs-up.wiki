@@ -52,12 +52,14 @@ Total: 210.78 KB
 
 ### 1. Lighthouse 점수
 <img alt="image" src="https://github.com/user-attachments/assets/e256a1fe-36ae-4360-bee0-fa73d9b6de18" />
+
 - ✅ 성능 91/100으로 대폭 개선됨
   - FCP 1.1s, LCP 1.8s로 Phase 1 대비 매우 빨라졌으며, 메인 스레드 블로킹 0ms로 최적화 완료.
 - ⚠️ 백엔드 API 응답 317ms가 병목
   - /api/quiz/ 호출 시간을 줄여야 하고, 자바스크립트 축소로 457KB 추가 절감 가능.
 - 🔧 SEO(82/100) 및 보안 개선 필요 
   - 메타 설명 추가, robots.txt 수정, CSP/HSTS 헤더 설정으로 점수 향상 가능.
+
 
 
 ### 2. Performance
