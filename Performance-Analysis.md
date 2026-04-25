@@ -51,7 +51,7 @@ Total: 210.78 KB
 ## 성능 측정 방법
 
 ### 1. Lighthouse 점수
-<img width="957" height="257" alt="image" src="https://github.com/user-attachments/assets/e256a1fe-36ae-4360-bee0-fa73d9b6de18" />
+<img alt="image" src="https://github.com/user-attachments/assets/e256a1fe-36ae-4360-bee0-fa73d9b6de18" />
 - ✅ 성능 91/100으로 대폭 개선됨
   - FCP 1.1s, LCP 1.8s로 Phase 1 대비 매우 빨라졌으며, 메인 스레드 블로킹 0ms로 최적화 완료.
 - ⚠️ 백엔드 API 응답 317ms가 병목
@@ -61,7 +61,7 @@ Total: 210.78 KB
 
 
 ### 2. Performance
-<img width="2011" height="1348" alt="image" src="https://github.com/user-attachments/assets/097420c8-3a8e-46dd-8c6e-77b4163030e8" />
+<img alt="image" src="https://github.com/user-attachments/assets/097420c8-3a8e-46dd-8c6e-77b4163030e8" />
 
 - LCP 0.21s, Main 스레드 블로킹 없음, 프레임 60fps 유지
 - Scripting 41ms, Painting 2ms로 렌더링 최적화 완료
