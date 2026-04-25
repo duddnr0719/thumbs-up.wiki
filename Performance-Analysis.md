@@ -50,35 +50,21 @@ Total: 210.78 KB
 
 ## 성능 측정 방법
 
-### 1. Lighthouse CLI
+### 1. Lighthouse 점수
+<img width="957" height="257" alt="image" src="https://github.com/user-attachments/assets/e256a1fe-36ae-4360-bee0-fa73d9b6de18" />
+- ✅ 성능 91/100으로 대폭 개선됨
+  - FCP 1.1s, LCP 1.8s로 Phase 1 대비 매우 빨라졌으며, 메인 스레드 블로킹 0ms로 최적화 완료.
+- ⚠️ 백엔드 API 응답 317ms가 병목
+  - /api/quiz/ 호출 시간을 줄여야 하고, 자바스크립트 축소로 457KB 추가 절감 가능.
+- 🔧 SEO(82/100) 및 보안 개선 필요 
+  - 메타 설명 추가, robots.txt 수정, CSP/HSTS 헤더 설정으로 점수 향상 가능.
 
-```bash
-npx lighthouse http://localhost:5175 --output=json
-```
 
-### 2. 번들 분석
+### 2. Performance
+<img width="2011" height="1348" alt="image" src="https://github.com/user-attachments/assets/097420c8-3a8e-46dd-8c6e-77b4163030e8" />
 
-```bash
-# dist/stats.html 열기
-```
-
-### 3. Chrome DevTools
-
-```
-F12 → Performance 탭 → 녹화 → 분석
-```
-
-## Phase 2 목표
-
-- FCP: 5.0s → 3.5s (-30%)
-- LCP: 8.8s → 5.0s (-43%)
-- Performance: 62 → 72 (+16%)
-````
-
-이미지 추후 업데이트 예정
-
-- Lighthouse 점수 스크린샷
-- 번들 분석 차트
-- Performance 탭 스크린샷
+- LCP 0.21s, Main 스레드 블로킹 없음, 프레임 60fps 유지
+- Scripting 41ms, Painting 2ms로 렌더링 최적화 완료
+- 메인 스레드 작업 최소화 (메모리 효율적)
 
 ---
